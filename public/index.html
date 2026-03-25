@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Loading Files</title>
+  </head>
+  <body>
+    <div class="main-tabs">
+      <div class="headers">
+        <div class="load-files-tab header-tab">Загрузка работ</div>
+        <div class="files-list-tab header-tab">Список работ для оценки</div>
+      </div>
+
+      <div class="file-upload-container tab-content">
+        <div class="drop-zone" id="DropZone">
+          Перетащите файл сюда или выберите вручную
+        </div>
+        <div class="file-name" id="fileName">Файл не выбран</div>
+        <div class="file-list" id="FileList"></div>
+        <div class="pagination" id="Pagination"></div>
+        <input type="file" id="InputFile" class="main-form" multiple />
+        <label for="InputFile" class="file-label">
+          <span>Выбрать файл</span>
+        </label>
+        <button class="main-buttons" id="SendFile">Отправить файл</button>
+      </div>
+      <div class="mark-works-container tab-content">
+        <div class="marks-list" id="marksList"></div>
+        <div class="marks-pagination" id="marksPagination"></div>
+        <div id="fileViewerContainer" class="file-viewer-container" style="display: none">
+          <!-- Кнопка возврата к списку -->
+          <div class="window-for-file">
+            <button id="closeViewer" class="back-button">← Назад к списку</button>
+            <span id="fileNameTitle" class="file-title"></span>
+  
+            <!-- Iframe для отображения файла -->
+            <iframe
+              id="fileViewer"
+              class="file-viewer-frame"
+              title="Просмотр работы"
+            ></iframe>
+
+          </div>
+          <!-- Заголовок с именем файла -->
+
+          <!-- Форма для оценки -->
+          <div class="grade-form-container">
+            <span class="text-mark-work">Оценить работу:</span>
+
+            <div class="grade-input">
+              <label for="gradeSelect">Оценка:</label>
+              <select id="gradeSelect" class="grade-select">
+                <option value="">Выберите оценку</option>
+                <option value="5">5 - Отлично</option>
+                <option value="4">4 - Хорошо</option>
+                <option value="3">3 - Удовлетворительно</option>
+                <option value="2">2 - Неудовлетворительно</option>
+                <option value="1">1 - Плохо</option>
+              </select>
+            </div>
+
+            <div class="comment-input">
+              <label for="commentText">Комментарий:</label>
+              <textarea
+                id="commentText"
+                class="comment-textarea"
+                placeholder="Ваш комментарий"
+                rows="4"
+              ></textarea>
+            </div>
+
+            <button id="submitGrade" class="submit-grade-btn">
+              Отправить оценку
+            </button>
+          </div>
+
+          <div
+            class="existing-marks-container"
+            id="existingMarksContainer"
+          ></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="client.js"></script>
+  </body>
+</html>

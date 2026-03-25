@@ -1,0 +1,77 @@
+body {
+    display: flexbox;
+    flex-direction: column;
+    justify-content: center;
+    background: #5F8CB8;
+    background: radial-gradient(circle, rgba(95, 140, 184, 1) 0%, rgba(27, 54, 92, 1) 100%);
+
+}
+
+.fields-for-login {
+  display: flex;
+  flex-direction: column;
+  width: 100%; 
+  gap: 10px;
+  margin-top: 120px;
+}
+
+.fields-for-login input {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+  border: 1px solid #5F7285;
+  border-radius: 3px;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.fields-for-login input:focus{
+    outline: none;    
+     box-shadow:
+    0 8px 20px rgba(27, 54, 92, 0.25),
+    0 4px 10px rgba(27, 54, 92, 0.25);
+    transform: translateY(-2px);
+}
+
+.buttons-for-login {
+  display: flex;
+  gap: 10px; /* расстояние между кнопками */
+  width: 100%; /* растягиваем на всю ширину формы */
+}
+
+
+.login-button, .register-button {
+  flex: 1; /* обе кнопки одинаковой ширины */
+  padding: 8px;
+  border-radius: 3px;
+  border: 1px solid #5F7285;
+  cursor: pointer;
+  background-color: #4A9AEA;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+  color: white;
+  
+}
+
+.login-button:hover{
+  background-color: #1B365C;
+  box-shadow:
+    0 8px 20px rgba(27, 54, 92, 0.25),
+    0 4px 10px rgba(27, 54, 92, 0.25);
+  transform: translateY(-2px);
+}
+
+.register-button:hover{
+  background-color: #1B365C;
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.25),
+    0 4px 10px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  gap: 10px;
+  max-width: 300px; /* ограничиваем ширину формы */
+  margin: auto; /* центрируем вертикально и горизонтально */
+}
